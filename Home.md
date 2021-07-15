@@ -1,1 +1,1 @@
-Welcome to my/wiki (:
+Welcome to [my/wiki](//github.com/alex-salnikov/my/wiki) (:
